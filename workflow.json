@@ -1,0 +1,47 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Inbound Customer Call",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "voice_support_agent",
+        "type": "Agent",
+        "label": "HomeMate Voice Support Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a03964c6a798eabfb32b2b",
+        "agent_type": "voice",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "has_knowledge_base": true,
+        "rag_id": "69a03935f572c99c0ffb77fc",
+        "voice_config": {
+          "initiator": "human",
+          "message": "",
+          "language": "en",
+          "voice": "sage"
+        },
+        "tools": ["HUBSPOT_CREATE_TICKET", "HUBSPOT_CREATE_CONTACT"]
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Call Resolution / Ticket",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "voice_support_agent"
+      },
+      {
+        "source": "voice_support_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}

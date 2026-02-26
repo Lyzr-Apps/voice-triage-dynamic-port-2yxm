@@ -1,0 +1,43 @@
+{
+  "agent_name": "HomeMate Voice Support Agent",
+  "agent_id": "69a03964c6a798eabfb32b2b",
+  "description": "Handles inbound customer voice calls, conducts guided triage conversations to identify issues, resolves common queries about products, availability, complaints and feedback using HomeMate knowledge base, collects customer contact info and sentiment for complex cases, and creates HubSpot tickets with issue category, severity, and customer details when escalation is needed",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "call_summary": { "type": "string" },
+          "issue_category": { "type": "string" },
+          "resolution_status": { "type": "string" },
+          "customer_name": { "type": "string" },
+          "customer_phone": { "type": "string" },
+          "customer_email": { "type": "string" },
+          "severity": { "type": "string" },
+          "sentiment": { "type": "string" },
+          "ticket_id": { "type": "string" },
+          "resolution_details": { "type": "string" }
+        },
+        "required": [
+          "call_summary",
+          "issue_category",
+          "resolution_status",
+          "customer_name",
+          "customer_phone",
+          "customer_email",
+          "severity",
+          "sentiment",
+          "ticket_id",
+          "resolution_details"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "agent_name": "HomeMate Voice Support Agent",
+  "agent_id": "69a03964c6a798eabfb32b2b",
+  "description": "Handles inbound customer voice calls, conducts guided triage conversations to identify issues, resolves common queries about products, availability, complaints and feedback using HomeMate knowledge base, collects customer contact info and sentiment for complex cases, and creates HubSpot tickets with issue category, severity, and customer details when escalation is needed",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}
